@@ -1,0 +1,7 @@
+# Reproduction Guide — DIRM-3D Path 1
+
+## Quick Start
+
+### 1. Install Dependencies
+```bash
+pip install -r ../ARTIFACTS/requirements.txt

@@ -1,0 +1,17 @@
+% Two-panel TikZ figure: figures/fig_hopfion_nanoprism_entanglement.tex
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[>=Stealth, font=\small]
+\node[draw=black!65, rounded corners=3pt, fill=gray!5, inner sep=6pt, align=left] (a) at (0,0) {
+  \textbf{(a) Single-Hopfion + Photon Spatiotemporal Tomography (80~keV)}\\
+  $\ket{\Psi_e(0)} = \frac{1}{\sqrt{2}}(\ket{e_L} + \ket{e_R}) \longrightarrow \rho_{e\gamma}$ on $\mathbb{C}^2 \otimes \mathrm{span}\{\ket{0_\gamma}, \ket{1_R}, \ket{1_L}\}$\\
+  Positive-frequency phasors $\tilde{\mathbf{E}}^{(b)}(\mathbf{x}, \omega_0) = \int_0^T \mathbf{E}^{(b)}(\mathbf{x}, t) e^{+i\omega_0 t}\,\mathrm{d}t$, spatial overlap $S_{LR} = \braket{\psi_L | \psi_R}$
+};
+\node[draw=black!65, rounded corners=3pt, fill=gray!5, inner sep=6pt, align=left, below=0.45cm of a] (b) {
+  \textbf{(b) Sequential Two-Hopfion Cavity-Mediated Bell CHSH Protocol}\\
+  Hopfion 1 (Alice) $\xrightarrow{\Delta t_{\mathrm{delay}}}$ Cavity Memory $e^{-\gamma_2 \Delta t_{\mathrm{delay}}}$ $\longrightarrow$ Hopfion 2 (Bob) + Attenuation-Sensitive Click POVM
+};
+\end{tikzpicture}
+\caption{\textbf{DIRM-3D v4.0 hybrid soliton--gauge entanglement protocols.} \textbf{(a)} Spatiotemporal positive-frequency helicity and spatial mode overlap tomography across the $6\times 6$ vacuum-inclusive Fock space. \textbf{(b)} Sequential two-Hopfion cavity-mediated Bell CHSH protocol with physical detector click probability scaling.}
+\label{fig:hopfion_nanoprism_entanglement}
+\end{figure*}

@@ -1,0 +1,15 @@
+lattice:
+  L: 12
+  dimensions: 3
+  periodic: true
+
+action:
+  beta: 5.7
+  group: SU3
+
+simulation:
+  mode: both
+  thermalization_sweeps: 8000
+  measurement_sweeps: 8000
+  measure_interval: 10
+  seed: 20260923

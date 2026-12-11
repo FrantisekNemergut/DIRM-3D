@@ -1,0 +1,29 @@
+========================================================================
+DIRM-3D Path 1 — Confinement from Ensemble Averaging
+Complete Submission & Reproduction Package
+========================================================================
+
+Paper Title:
+  Confinement from Ensemble Averaging: Single-Trajectory versus
+  Path-Integral SU(3) Gauge Dynamics
+
+Author: František
+Date: 2026-10-11
+Version: 1.0 — Final Submission
+
+STRUCTURE:
+  MANUSCRIPT/        → LaTeX source, compiled PDF, bib, cover letter
+  REPRODUCTION/      → All data, scripts, configs, pre-registration
+  ARTIFACTS/         → Simulation engines & validation code
+  EXTRAS/            → Checklist & metadata for Zenodo/arXiv
+
+QUICK START:
+  1. Read MANUSCRIPT/dirm3d_path1_manuscript.pdf for the paper
+  2. See REPRODUCTION/README.md to regenerate all figures/tables
+  3. Run ARTIFACTS/dirm3d_su3_mc.py to reproduce Monte Carlo results
+  4. Run ARTIFACTS/dirm3d_classical.py to reproduce classical results
+
+LICENSE:
+  Manuscript: CC-BY 4.0
+  Code: MIT License
+========================================================================

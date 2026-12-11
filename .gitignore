@@ -1,0 +1,4 @@
+.ssh/
+.netrc
+*.pem
+*.key

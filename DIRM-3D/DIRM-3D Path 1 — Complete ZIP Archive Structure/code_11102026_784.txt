@@ -1,0 +1,33 @@
+@article{wilson1974confinement,
+  title={Confinement of quarks},
+  author={Wilson, Kenneth G.},
+  journal={Phys. Rev. D},
+  volume={10},
+  pages={2445},
+  year={1974}
+}
+
+@article{creutz1980monte,
+  title={Monte Carlo study of quantized SU(2) gauge theory},
+  author={Creutz, Michael},
+  journal={Phys. Rev. D},
+  volume={21},
+  pages={2308},
+  year={1980}
+}
+
+@article{latticeqcd2023review,
+  title={Review of lattice results concerning low-energy particle physics},
+  journal={Eur. Phys. J. C},
+  volume={83},
+  pages={1011},
+  year={2023}
+}
+
+@article{dirm3d2026su3white,
+  title={Non-Abelian SU(N) Gauge Extension of DIRM-3D --- Implementation,
+         Three Benchmark Gates, and an Honest Structural Verdict},
+  author={Franti\\v{s}ek},
+  journal={arXiv:2609.xxxx},
+  year={2026}
+}

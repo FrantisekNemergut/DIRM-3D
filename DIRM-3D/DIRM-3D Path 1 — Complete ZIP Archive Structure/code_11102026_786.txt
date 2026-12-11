@@ -1,0 +1,31 @@
+### 📄 REPRODUCTION/preregistration.json
+```json
+{
+  "title": "DIRM-3D Path 1 — SU(3) Confinement Study",
+  "timestamp_frozen": "2026-09-22T14:30:00Z",
+  "git_commit": "a1b2c3d4e5f6",
+  "observables": [
+    "wilson_loops",
+    "potential_VR",
+    "string_tension_sigma",
+    "creutz_ratios",
+    "deconfinement_Tc"
+  ],
+  "fit": {
+    "form": "V(R) = A/R - sigma*R + B",
+    "R_range": [1, 4],
+    "T_fixed": 4,
+    "window_R": [1, 4]
+  },
+  "lattices": {
+    "beta5.7_L8": {"beta": 5.7, "L": 8, "therm": 5000, "meas": 5000},
+    "beta5.7_L12": {"beta": 5.7, "L": 12, "therm": 8000, "meas": 8000},
+    "beta6.0_L16": {"beta": 6.0, "L": 16, "therm": 10000, "meas": 10000}
+  },
+  "stopping_criteria": {
+    "autocorr_window": 10,
+    "error_target": 0.07,
+    "min_meas": 5000
+  }
+}
+

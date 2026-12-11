@@ -1,0 +1,41 @@
+dirm3d-path1-confinement-paper/
+├── 📄 README-FIRST.txt
+├── 📁 MANUSCRIPT/
+│   ├── dirm3d_path1_manuscript.tex
+│   ├── dirm3d_path1_manuscript.pdf
+│   ├── references.bib
+│   └── cover_letter.md
+├── 📁 REPRODUCTION/
+│   ├── README.md
+│   ├── preregistration.json
+│   ├── preregistration.sha256
+│   ├── preregistration_freeze_log.txt
+│   ├── 📁 configs/
+│   │   ├── beta5.7_L8.yaml
+│   │   ├── beta5.7_L12.yaml
+│   │   └── beta6.0_L16.yaml
+│   ├── 📁 scripts/
+│   │   ├── run_measurement.py
+│   │   ├── analysis_potential.py
+│   │   ├── creutz_ratios.py
+│   │   └── deconfinement_test.py
+│   ├── 📁 data/
+│   │   ├── wilson_loops_classical_beta5.7_L8.csv
+│   │   ├── wilson_loops_mc_beta5.7_L8.csv
+│   │   ├── wilson_loops_mc_beta5.7_L12.csv
+│   │   └── wilson_loops_mc_beta6.0_L16.csv
+│   └── 📁 figures/
+│       ├── fig1_potential.py
+│       ├── fig2_area_law.py
+│       ├── fig3_creutz_ratios.py
+│       └── fig4_deconfinement.py
+├── 📁 ARTIFACTS/
+│   ├── dirm3d_su3_mc.py
+│   ├── dirm3d_classical.py
+│   ├── gauge_covariance_test.py
+│   ├── energy_conservation.py
+│   └── requirements.txt
+├── 📁 EXTRAS/
+│   ├── SUBMISSION_CHECKLIST.md
+│   └── zenodo_metadata.json
+├── └── LICENSE

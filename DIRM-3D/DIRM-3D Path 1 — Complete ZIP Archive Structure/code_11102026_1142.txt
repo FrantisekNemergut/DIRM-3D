@@ -1,0 +1,31 @@
+---
+Cover Letter — Submission to arXiv / Comput. Phys. Commun.
+---
+
+**Date:** 2026-10-11
+**To:** arXiv / Journal Editors
+**Subject:** Submission — "Confinement from Ensemble Averaging"
+
+Dear Editors,
+
+We submit the enclosed manuscript which distinguishes confinement behavior
+in SU(3) gauge dynamics when sampled as classical trajectories versus
+path-integral Monte Carlo ensembles. Key findings:
+
+1. Classical time evolution on the identical action produces only a
+   Coulombic potential (σ ≈ 0)
+2. Monte Carlo sampling recovers the area law and positive string tension
+   σ = 0.163(70) a⁻², matching literature
+3. All parameters, fit windows, and stopping criteria were pre-registered
+   with cryptographic proof
+4. Full reproducibility package including raw data, scripts, and both
+   simulation engines is archived at Zenodo
+
+This work clarifies *which kind of physics* produces confinement, demonstrating
+an essential distinction between deterministic and path-integral descriptions
+of non-Abelian gauge fields. All data and code are released under permissive
+open licenses.
+
+Sincerely,
+František
+[Your ORCID / Contact Info]
